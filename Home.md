@@ -17,5 +17,5 @@ Snake is a 2D game where the player needs to maneuvers a line(snake) which grows
 
 **1/5/2020**
 
-*Added leaderboard
-*Added 3 lives to the snake
+* Added leaderboard
+* Added 3 lives to the snake
