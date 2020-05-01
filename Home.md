@@ -19,3 +19,4 @@ Snake is a 2D game where the player needs to maneuvers a line(snake) which grows
 
 * Added leaderboard
 * Added 3 lives to the snake
+* Added main menu to the game
