@@ -14,3 +14,8 @@ Snake is a 2D game where the player needs to maneuvers a line(snake) which grows
 * The locations of the obstacles are randomized.
 * The user score is displayed at the start of the program and will update while the user is playing.
 * Replaced some code with function for reusability.
+
+**1/5/2020**
+
+*Added leaderboard
+*Added 3 lives to the snake
